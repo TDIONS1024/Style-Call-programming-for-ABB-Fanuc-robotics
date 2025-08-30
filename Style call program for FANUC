@@ -1,0 +1,10 @@
+UTOOL _NUM2=2;
+PR[6:giohome] 100% Fine;
+RO [1:Tool1.A]=OFF; 
+RO [2:Tool1.B]=ON;
+R[1:giocount]=GI[1];
+SELECT R[1:giocount]=1,CALL TSSTSELECT1;
+       =2,CALL TSSTSELECT2;
+       =3,CALL TSSTSELECT3;
+       ELSE, CALL TSSTELES;
+
